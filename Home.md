@@ -5,7 +5,15 @@ Welcome to the MyMovieList wiki!
 * User Login
 * Ability to friend other users
 * Pull info from Metacritic
+  * (movie poster/box art, genre, MPAA rating, and total critic score)
 * Add movies to a Watched List
-* User must add score to a film before they can be save it to a Watched List
-* After user has scored and added movie they can recommend film to another user
+  * Users must add score to a film before they can be save it to a Watched List
+* After the user has scored and added the movie, they can recommend it to another user
 * User main page will include top-rated list of watched films as well as a list of unwatched recommended films
+
+## Additional Features
+
+* Users can add a text review to accompany their score
+* Discussion threads below reviews for friended users only
+* Users can remove films from recommended lists by giving them a score
+* Users friended with another can add films immediately to the recommended list
