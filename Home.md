@@ -17,3 +17,14 @@ Welcome to the MyMovieList wiki!
 * Discussion threads below reviews for friended users only
 * Users can remove films from recommended lists by giving them a score
 * Users friended with another can add films immediately to the recommended list
+
+## Tools and Languages
+
+* HTML5 + CSS3
+* JavaScript
+* JQuery
+* MySQL
+* PHP
+* Laravel Framework
+* Github
+* Metacritic Web API
