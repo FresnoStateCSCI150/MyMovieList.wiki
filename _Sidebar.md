@@ -1,5 +1,5 @@
 ### Team Members
 * Jheovanny Camacho
 * Robert Garza
-* Stephen Nguyen
+* Steven Nguyen
 * John Warmerdam
