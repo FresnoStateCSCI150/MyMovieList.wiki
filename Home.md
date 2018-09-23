@@ -29,4 +29,4 @@ Welcome to the MyMovieList wiki!
 * Github
 * Metacritic Web API
 
-![UML Use Case](https://imgur.com/GbO8cAG)
+![UML Use Case](https://i.imgur.com/GbO8cAG.png)
