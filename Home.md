@@ -28,3 +28,5 @@ Welcome to the MyMovieList wiki!
 * Laravel Framework
 * Github
 * Metacritic Web API
+
+![UML Use Case](https://imgur.com/GbO8cAG)
