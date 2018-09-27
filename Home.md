@@ -21,7 +21,7 @@ store movie information, and forum posts and information.</p>
 <h4>2.1.4 The MetaCritic API</h4>
 <p>The Metacritic API will be used to verify movie data and return critic scores, movie summaries, actor information, and MPAA ratings.</p>
 <p>The API will return JSON data that would need to be parsed and made presentable on the front-end. Example of an API call will result in the following JSON:</p>
-
+<p><code>
 {
 "result": {
 "name": "Star Trek Into Darkness",
@@ -42,7 +42,7 @@ store movie information, and forum posts and information.</p>
 "rlsdate": "2013-05-15",
 "url": "http://www.metacritic.com/movie/star-trek-into-darkness"
   }
-}
+}</code></p>
 
 <h2>3. Requirements</h2>
 <h3>Main Features<h3>
