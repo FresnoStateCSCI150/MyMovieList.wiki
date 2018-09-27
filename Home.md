@@ -45,7 +45,7 @@ store movie information, and forum posts and information.</p>
 }</code></p>
 
 <h2>3. Requirements</h2>
-<h3>Main Features<h3>
+<h3>Main Features</h3>
 
 * User Login
 * Ability to friend other users
