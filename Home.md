@@ -2,7 +2,9 @@
 
 <h2>1. Introduction</h2>
 <h3>1.1 Purpose</h3>
-MyMovieList is a web based social media platform that allows users to rate, review, and recommend movies to other users. This wiki will outline project requirements for development of this web site.  
+<p>MyMovieList is a web based social media platform that allows users to rate, review, and recommend movies to other users. This wiki will outline project requirements for development of this web site.</p>
+<h3>1.2 Scope</h3>
+<p>MyMovieList is an application for all users with a love for movies and an interest in sharing those films with their friends. Users will create an account, search for films using the Metacritic API, and score and review those films. Users will be able to recommend movies to their friends that they have not watched (i.e. have no been rated by that user), and discuss films on message boards designated for those movies.</p>
  
 Main Features
 
