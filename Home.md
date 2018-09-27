@@ -22,27 +22,27 @@ store movie information, and forum posts and information.</p>
 <p>The Metacritic API will be used to verify movie data and return critic scores, movie summaries, actor information, and MPAA ratings.</p>
 <p>The API will return JSON data that would need to be parsed and made presentable on the front-end. Example of an API call will result in the following JSON:</p>
 <p><code>
-{</p>
- <p>"result": {</p>
- <p>"name": "Star Trek Into Darkness",</p>
- <p>"score": "72",</p>
- <p>"genre": [</p>
-   <p>"Action",</p>
-   <p>"Adventure",</p>
-   <p>"Sci-Fi",</p>
-   <p>"Thriller"</p>
-<p>],</p>
-<p>"thumbnail": "http://static.metacritic.com/images/products/movies/4/c7350d7a54a3301ee5c3d218df59ad45-98.jpg",</p>
-<p>"userscore": 7.8,</p>
-<p>"summary": "After the crew of the Enterprise find an unstoppable force of terror from within their own organization, Captain Kirk leads a manhunt to a war-zone world to capture a one man weapon of mass destruction.",</p>
-<p>"runtime": "132 min",</p>
-<p>"director": "J.J. Abrams",</p>
-<p>"cast": "Benedict Cumberbatch, Chris Pine, Zachary Quinto, Zoe Saldana",</p>
-<p>"rating": "PG-13",</p>
-<p>"rlsdate": "2013-05-15",</p>
-<p>"url": "http://www.metacritic.com/movie/star-trek-into-darkness"</p>
-   <p>}</p>
-<p>}</code></p>
+{
+"result": {
+"name": "Star Trek Into Darkness",
+"score": "72",
+"genre": [
+  "Action",
+  "Adventure",
+  "Sci-Fi",
+  "Thriller"
+],
+"thumbnail": "http://static.metacritic.com/images/products/movies/4/c7350d7a54a3301ee5c3d218df59ad45-98.jpg",
+"userscore": 7.8,
+"summary": "After the crew of the Enterprise find an unstoppable force of terror from within their own organization, Captain Kirk leads a manhunt to a war-zone world to capture a one man weapon of mass destruction.",
+"runtime": "132 min",
+"director": "J.J. Abrams",
+"cast": "Benedict Cumberbatch, Chris Pine, Zachary Quinto, Zoe Saldana",
+"rating": "PG-13",
+"rlsdate": "2013-05-15",
+"url": "http://www.metacritic.com/movie/star-trek-into-darkness"
+}
+}</code></p>
 
 <h2>3. Requirements</h2>
 <h3>Main Features<h3>
