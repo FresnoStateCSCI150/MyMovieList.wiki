@@ -7,7 +7,19 @@
 <p>MyMovieList is an application for all users with a love for movies and an interest in sharing those films with their friends. Users will create an account, search for films using the Metacritic API, and score and review those films. Users will be able to recommend movies to their friends that they have not watched (i.e. have no been rated by that user), and discuss films on message boards designated for those movies.</p>
 <h3>1.3 Overview</h3>
 <p>This wiki is intended to cover the key aspects of this project's scope. Sections are broken down to better explain design, functionality, and software development tools used to build MyMovieList application. This wiki is intended for developers to break down priority features of this project.</p> 
-
+<h2>2. Description</h2>
+<h3>2.1 Components</h3>
+There are four main components or MyMovieList: the client, server, database and Metacritic API.
+<h4>2.1.1 The Client<h4>
+<p>The client, or front-end, will utilize HTML 5, css3, and javascript to present a pleasant and interactive 
+experience for the user.</p>
+<h4>2.1.2 The Server</h4>
+<p>The server is the in-between from the front-end and the database. This project will utilize PHP.</p>
+<h4>2.1.3 The Database</h4>
+<p>The database will be MySQL, and instructions will be passed from PHP MySQL functions to request user data, 
+store movie information, and forum posts and information.</p>
+<h4>2.1.4 The MetaCritic API</h4>
+<p>The Metacritic API will be used to verify movie data and return critic scores, movie summaries, actor information, and MPAA ratings.</p>
 Main Features
 
 * User Login
