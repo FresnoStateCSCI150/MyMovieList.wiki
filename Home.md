@@ -76,4 +76,4 @@ experience for the user.</p>
 <h2>4. Diagrams</h2>
 <h3>4.1 Use Case Diagram</h3>
 
-![UML Use Case](https://i.imgur.com/GbO8cAG.png)
+![UML Use Case](https://imgur.com/05RcOab)
