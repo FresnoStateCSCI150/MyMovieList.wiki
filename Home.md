@@ -82,7 +82,7 @@ ID: FR4
 Title: Add friend  
 Description: The user can add other users on the website to their friends list.  
 Rationale: So that the user can make use of features such as recommending movies, discussing movies, etc.  
-Dependencies: FR1
+Dependencies: FR2
 
 <h3>3.2 Additional Features</h3>
 
