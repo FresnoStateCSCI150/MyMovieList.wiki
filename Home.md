@@ -56,24 +56,28 @@ _Note by John Warmerdam: I am keeping these bullet points for now, so that we ca
 * After the user has scored and added the movie, they can recommend it to another user
 * User main page will include top-rated list of watched films as well as a list of unwatched recommended film
 
+#### 3.1.1 Functional requirement 1
 ID: FR1  
 Title: User registration  
 Description: If a user intends to use our social media site the user must register their information, which includes a username, password, and email address.  
 Rationale: So that a user can register an account for the site.  
 Dependencies: None
 
+#### 3.1.2 Functional requirement 2
 ID: FR2  
 Title: User login  
 Description: If they have registered on the website, the user logs in by providing their email and password.  
 Rationale: So that the user can use the features of the website.  
 Dependencies: FR1
 
+#### 3.1.3 Functional requirement 3
 ID: FR3  
 Title: Reset password  
 Description: If the user has forgotten their password, then they can request a password reset. A link allowing them to do so will be sent to their registered email address.  
 Rationale: So that the user can change their password if they have forgotten it.  
 Dependencies: FR1
 
+#### 3.1.4 Functional requirement 4
 ID: FR4  
 Title: Add friend  
 Description: The user can add other users on the website to their friends list.  
