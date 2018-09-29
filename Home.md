@@ -46,14 +46,39 @@ experience for the user.</p>
 <h2>3. Requirements</h2>
 <h3>3.1 Main Features</h3>
 
-* User Login
+_Note by John Warmerdam: I am keeping these bullet points for now, so that we can refer to them as we add the functional requirements. I'm assuming that we want the functional requirements to replace them. If we want to remove them later, we can._
+* User login
 * Ability to friend other users
 * Pull info from Metacritic
   * (movie poster/box art, genre, MPAA rating, and total critic score)
 * Add movies to a Watched List
   * Users must add score to a film before they can be save it to a Watched List
 * After the user has scored and added the movie, they can recommend it to another user
-* User main page will include top-rated list of watched films as well as a list of unwatched recommended films
+* User main page will include top-rated list of watched films as well as a list of unwatched recommended film
+
+ID: FR1  
+Title: User registration  
+Description: If a user intends to use our social media site the user must register their information, which includes a username, password, and email address.  
+Rationale: So that a user can register an account for the site.  
+Dependencies: None
+
+ID: FR2  
+Title: User login  
+Description: If they have registered on the website, the user logs in by providing their email and password.  
+Rationale: So that the user can use the features of the website.  
+Dependencies: FR1
+
+ID: FR3  
+Title: Reset password  
+Description: If the user has forgotten their password, then they can request a password reset. A link allowing them to do so will be sent to their registered email address.  
+Rationale: So that the user can change their password if they have forgotten it.  
+Dependencies: FR1
+
+ID: FR4  
+Title: Add friend  
+Description: The user can add other users on the website to their friends list.  
+Rationale: So that the user can make use of features such as recommending movies, discussing movies, etc.  
+Dependencies: FR1
 
 <h3>3.2 Additional Features</h3>
 
