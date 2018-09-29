@@ -44,7 +44,7 @@ experience for the user.</p>
 }</code></p>
 
 <h2>3. Requirements</h2>
-<h3>Main Features</h3>
+<h3>3.1 Main Features</h3>
 
 * User Login
 * Ability to friend other users
@@ -55,14 +55,14 @@ experience for the user.</p>
 * After the user has scored and added the movie, they can recommend it to another user
 * User main page will include top-rated list of watched films as well as a list of unwatched recommended films
 
-## Additional Features
+<h3>3.2 Additional Features</h3>
 
 * Users can add a text review to accompany their score
 * Discussion threads below reviews for friended users only
 * Users can remove films from recommended lists by giving them a score
 * Users friended with another can add films immediately to the recommended list
 
-## Tools and Languages
+<h3>3.3 Tools and Languages</h3>
 
 * HTML5 + CSS3
 * JavaScript
