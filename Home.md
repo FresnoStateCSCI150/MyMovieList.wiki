@@ -123,4 +123,4 @@ Dependncies: FR2
 ## 4. Diagrams
 ### 4.1 Use Case Diagram
 
-![UML Use Case](https://i.imgur.com/05RcOab.png)
+![UML Use Case](https://i.imgur.com/iTpAMBB.jpg)
