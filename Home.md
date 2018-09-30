@@ -95,6 +95,13 @@ Description: The user can add other users on the website to their friends list.\
 Rationale: So that the user can make use of features such as recommending movies, discussing movies, etc.\
 Dependencies: FR2
 
+#### 3.1.5 Functional requirement 5
+ID: FR5\
+Title: Search, add, and rate movie\
+Description: User can search the movie they like through the movie database. User can add that movie to their list and rate that movie.\
+Rationale:So that they will have a list of their movies and they have their own score of those movie\
+Dependncies: FR2
+
 ### 3.2 Additional Features
 
 * Users can add a text review to accompany their score
