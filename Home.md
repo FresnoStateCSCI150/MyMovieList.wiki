@@ -5,17 +5,17 @@
 MyMovieList is a web based social media platform that allows users to rate, review, and recommend movies to other users. This wiki will outline project requirements for development of this web site.
 
 ### 1.2 Scope
-MyMovieList is an application for all users with a love for movies and an interest in sharing those films with their friends. Users will create an account, search for films using the Metacritic API, and score and review those films. Users will be able to recommend movies to their friends that they have not watched (e.g. have not been rated by that user), and discuss films on message boards designated for those movies.
+MyMovieList is an application for all users with a love for movies and an interest in sharing those films with their friends. Users will create an account, search for films using The Movie Database API, and score and review those films. Users will be able to recommend movies to their friends that they have not watched (e.g. have not been rated by that user), and discuss films on message boards designated for those movies.
 
 ### 1.3 Overview
 This wiki is intended to cover the key aspects of this project's scope. Sections are broken down to better explain design, functionality, and software development tools used to build MyMovieList application. This wiki is intended for developers to break down priority features of this project.
 
 ## 2. Description
 ### 2.1 Components
-There are four main components or MyMovieList: the client, server, database and Metacritic API.
+There are four main components or MyMovieList: the client, server, database and The Movie Database API.
 
 #### 2.1.1 The Client
-The client, or front-end, will utilize HTML 5, css3, and javascript to present a pleasant and interactive 
+The client, or front-end, will utilize HTML 5, CSS 3, and JavaScript to present a pleasant and interactive 
 experience for the user.
 
 #### 2.1.2 The Server
@@ -60,7 +60,7 @@ _Note by John Warmerdam: I am keeping these bullet points for now, so that we ca
 
 * User login
 * Ability to friend other users
-* Pull info from Metacritic
+* Pull info from TMDb
   * (movie poster/box art, genre, MPAA rating, and total critic score)
 * Add movies to a Watched List
   * Users must add score to a film before they can be save it to a Watched List
@@ -99,8 +99,29 @@ Dependencies: FR2
 ID: FR5\
 Title: Search, add, and rate movie\
 Description: User can search the movie they like through the movie database. User can add that movie to their list and rate that movie.\
-Rationale:So that they will have a list of their movies and they have their own score of those movie\
-Dependncies: FR2
+Rationale: So that they will have a list of their movies and they have their own score of those movie\
+Dependencies: FR2
+
+#### 3.1.6 Functional requirement 6
+ID: FR6\
+Title: Recommend movies\
+Description: User can add movies as recommendations to other users' unwatched list.\
+Rationale: So that the user can recommend movies that they have watched and rated to other users.\
+Dependencies: FR2, FR5
+
+#### 3.1.7 Functional requirement 7
+ID: FR7\
+Title: View movie message boards\
+Description: User can visit the message boards and read posts from other users.\
+Rationale: So that the user can read and participate in the MyMovieList community.\
+Dependencies: FR2
+
+#### 3.1.8 Functional requirement 8
+ID: FR8\
+Title: Post in message boards\
+Description: User can post their own posts on the message board for other users to see.\
+Rationale: So that the user can communicate and discuss movie recommendations with friends and other users.\
+Dependencies: FR2, FR7
 
 ### 3.2 Additional Features
 
@@ -118,7 +139,7 @@ Dependncies: FR2
 * PHP
 * Laravel Framework
 * Github
-* Metacritic Web API
+* The Movie Database Web API
 
 ## 4. Diagrams
 ### 4.1 Use Case Diagram
