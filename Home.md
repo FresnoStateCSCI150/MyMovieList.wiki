@@ -54,18 +54,7 @@ The API will return JSON data that would need to be parsed and made presentable 
 ```
 
 ## 3. Requirements
-### 3.1 Main Features
-
-_Note by John Warmerdam: I am keeping these bullet points for now, so that we can refer to them as we add the functional requirements. I'm assuming that we want the functional requirements to replace them. If we want to remove them later, we can._
-
-* User login
-* Ability to friend other users
-* Pull info from TMDb
-  * (movie poster/box art, genre, MPAA rating, and total critic score)
-* Add movies to a Watched List
-  * Users must add score to a film before they can be save it to a Watched List
-* After the user has scored and added the movie, they can recommend it to another user
-* User main page will include top-rated list of watched films as well as a list of unwatched recommended film
+### 3.1 Functional Requirements
 
 #### 3.1.1 Functional requirement 1
 ID: FR1\
@@ -123,14 +112,7 @@ Description: User can post their own posts on the message board for other users 
 Rationale: So that the user can communicate and discuss movie recommendations with friends and other users.\
 Dependencies: FR2, FR7
 
-### 3.2 Additional Features
-
-* Users can add a text review to accompany their score
-* Discussion threads below reviews for friended users only
-* Users can remove films from recommended lists by giving them a score
-* Users friended with another can add films immediately to the recommended list
-
-### 3.3 Tools and Languages
+### 3.2 Tools and Languages
 
 * HTML5 + CSS3
 * JavaScript
