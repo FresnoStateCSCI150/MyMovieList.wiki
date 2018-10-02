@@ -148,4 +148,4 @@ Dependencies: FR2, FR7
 
 ### 4.2 Wireframe
 
-![Wire Frame](https://imgur.com/a/tSMuvYI)
+![Wire Frame](https://i.imgur.com/JiB8aVL.png)
