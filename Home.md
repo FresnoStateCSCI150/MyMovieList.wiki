@@ -24,8 +24,8 @@ The server is the in-between from the front-end and the database. This project w
 #### 2.1.3 The Database
 The database will be MySQL, and information will be requested from the database by PHP MySQL functions to request user data, store movie data, and store forum posts and information.
 
-#### 2.1.4 The MetaCritic API
-The Metacritic API will be used to verify movie data and return critic scores, movie summaries, actor information, and MPAA ratings.
+#### 2.1.4 The Movie Database API
+The Movie Database API will be used to verify movie data and return critic scores, movie summaries, actor information, and MPAA ratings.
 
 The API will return JSON data that would need to be parsed and made presentable on the front-end. Example of an API call will result in the following JSON:
 
