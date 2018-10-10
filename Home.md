@@ -22,7 +22,7 @@ There are four main components or MyMovieList: the client, server, database and 
 
 #### 2.1.1 The Client
 The client, or front-end, will utilize HTML 5, CSS 3, and JavaScript to present a pleasant and interactive 
-experience for the user.
+experience for the user. The Blade templating engine from the Laravel framework will also be used to develop some page views.
 
 #### 2.1.2 The Server
 The server is the in-between from the front-end and the database. The MySQL database is connected to the server and will provide information (users, posts) to the server which will then be pushed to the client/front-end for the user to see. The Laravel framework will assist in development of layouts, routing, controllers, etc. This project will utilize PHP.
