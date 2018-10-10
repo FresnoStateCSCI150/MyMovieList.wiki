@@ -8,7 +8,7 @@
 
 ## 1. Introduction
 ### 1.1 Purpose
-MyMovieList is a web based social media platform that allows users to rate, review, and recommend movies to other users. This wiki will outline project requirements for development of this web site.
+MyMovieList is a web based social media platform that allows users to rate, review, and recommend movies to other users. It will also include discussion boards for users to post and discuss movies, actors, and news. This wiki will outline project requirements for development of this web site.
 
 ### 1.2 Scope
 MyMovieList is an application for all users with a love for movies and an interest in sharing those films with their friends. Users will create an account, search for films using The Movie Database API, and score and review those films. Users will be able to recommend movies to their friends that they have not watched (e.g. have not been rated by that user), and discuss films on message boards designated for those movies.
@@ -25,7 +25,7 @@ The client, or front-end, will utilize HTML 5, CSS 3, and JavaScript to present 
 experience for the user.
 
 #### 2.1.2 The Server
-The server is the in-between from the front-end and the database. This project will utilize PHP.
+The server is the in-between from the front-end and the database. The MySQL database is connected to the server and will provide information (users, posts) to the server which will then be pushed to the client/front-end for the user to see. The Laravel framework will assist in development of layouts, routing, controllers, etc. This project will utilize PHP.
 
 #### 2.1.3 The Database
 The database will be MySQL, and information will be requested from the database by PHP MySQL functions to request user data, store movie data, and store forum posts and information.
