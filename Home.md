@@ -1,6 +1,6 @@
 # MyMovieList - CSCI 150 Fall 2018 Project
 
-##### Table of Contents
+#### Table of Contents
 [1. Introduction](#1-introduction)\
 [2. Description](#2-description)\
 [3. Requirements](#3-requirements)\
