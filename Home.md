@@ -1,5 +1,11 @@
 # MyMovieList - CSCI 150 Fall 2018 Project
 
+##### Table of Contents
+[1. Introduction](#1-introduction)\
+[2. Description](#2-description)\
+[3. Requirements](#3-requirements)\
+[4. Diagrams](#4-diagrams)
+
 ## 1. Introduction
 ### 1.1 Purpose
 MyMovieList is a web based social media platform that allows users to rate, review, and recommend movies to other users. This wiki will outline project requirements for development of this web site.
