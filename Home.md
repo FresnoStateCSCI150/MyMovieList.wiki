@@ -173,7 +173,7 @@ Dependencies: FR2, FR7
 ## 4. Diagrams
 ### 4.1 Use Case Diagram
 
-![UML Use Case](https://i.imgur.com/iTpAMBB.jpg)
+![UML Use Case](https://i.imgur.com/FP17h7M.png)
 
 ### 4.2 Wireframe
 
