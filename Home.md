@@ -177,4 +177,4 @@ Dependencies: FR2, FR7
 
 ### 4.2 Wireframe
 
-<a href="https://i.imgur.com/LO1Jv5L.png"><img src=https://i.imgur.com/LO1Jv5L.png></p>
+<a href="https://i.imgur.com/LO1Jv5L.png"><img src="https://i.imgur.com/LO1Jv5L.png" title="source: imgur.com" /></a>
